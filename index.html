@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio personal - Desarrollador de Software</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Antic+Slab&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bloqueado">
+
+    <!-- BIENVENIDA -->
+    <section id="bienvenida">
+        <h1 class="anim-entrada">¡Bienvenido! 👋</h1>
+        <p class="anim-entrada delay-1">Soy Simón Stiven Calle Vásquez, aprendiz de Desarrollo de Software.
+            Te invito a conocer mis proyectos y habilidades.</p>
+        <button type="button" id="btn-entrar" class="anim-entrada delay-2">Ver mi portafolio</button>
+    </section>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <button type="button" id="btn-menu">☰</button>
+
+        <h1>Simón Stiven Calle Vásquez</h1>
+        <p>Tecnólogo aprendiz del SENA en Desarrollo de Software</p>
+
+        <nav>
+            <ul id="menu-principal">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO: SOBRE MÍ (texto + carrusel lado a lado) -->
+        <section id="sobre-mi">
+            <div class="hero-lado-a-lado">
+                <!-- Texto a la izquierda -->
+                <div class="hero-texto">
+                    <h2>Sobre mí</h2>
+                    <p>Hola, soy Simón Stiven Calle Vásquez, un desarrollador de software en diversas tecnologías y
+                        lenguajes de programación.Soy una persona que le fascina poder estar creando cada dia, mejorar sus conocimientos y capacidades, intelgente y utiizar las herramientas del mundo para bien, saber ser dependiente y buena persona, me caracterizo por siempre poder ayudar, mejorar cada dia y aprender rapido y consiso, en mi area de estudio me gusta mantenerla limpia y siempre mantener un enfoque y lo mas importante, me gusta crear soluciones eficientes para resolver problemas del mundo
+                        real.</p>
+                    <a href="#proyectos" class="btn-hero">Ver mis proyectos</a>
+                </div>
+
+                <!-- Carrusel de imágenes a la derecha -->
+                <div class="hero-carousel">
+                    <div class="carousel-track">
+                        <img src="IMG/Fotico_1.jpeg" alt="Imagen 1" class="slide active">
+                        <img src="IMG/Fotico_2.jpeg" alt="Imagen 2" class="slide">
+                        <img src="IMG/Fotico_3.jpeg" alt="Imagen 3" class="slide">
+                        <img src="IMG/Fotico 4.jpeg" alt="Imagen 4" class="slide">
+                        <img src="IMG/Fotico_5.jpeg" alt="Imagen 5" class="slide">
+                    </div>
+
+                    <div class="carousel-dots">
+                        <button class="dot active" data-index="0"></button>
+                        <button class="dot" data-index="1"></button>
+                        <button class="dot" data-index="2"></button>
+                        <button class="dot" data-index="3"></button>
+                        <button class="dot" data-index="4"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="reveal">
+            <h2>Habilidades</h2>
+            <p>Estas son algunas de mis habilidades y lenguajes en los que me estoy formando:</p>
+            <ul>
+                <li>Lenguajes de programación: Python y JavaScript</li>
+                <li>Desarrollo web: HTML5, CSS</li>
+                <li>Bases de datos: MySQL</li>
+            </ul>
+        </section>
+
+        <section id="proyectos" class="reveal">
+            <h2>Proyectos y Retos</h2>
+
+            <div class="proyectos-grid">
+                <article class="card">
+                    <h3>Templora</h3>
+                    <p>Aplicación web del sector textil diseñada para que emprendedores creen y construyan su propia
+                        plantilla y catálogo personalizado (en desarrollo).</p>
+                    <img src="IMG/Templora.PNG" alt="Vista de Templora">
+                </article>
+
+                <article class="card">
+                    <h3>Portafolio</h3>
+                    <p>Un formulario para mostrar mi experiencia y habilidades, mostrando todos mis proyectos y logros
+                        que llevo, se encuentra en desarrollo y en ejecución por lo cual su vista previa aún no es
+                        posible.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section id="formulario" class="reveal">
+            <h2>Formulario</h2>
+
+            <form id="formulario-registro">
+                <div class="campo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha-nacimiento">Fecha de nacimiento:</label>
+                    <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" required>
+                </div>
+
+                <div class="campo">
+                    <span>Género:</span>
+                    <div class="genero">
+                        <label><input type="radio" name="genero" value="masculino" required> Masculino</label>
+                        <label><input type="radio" name="genero" value="femenino" required> Femenino</label>
+                        <label><input type="radio" name="genero" value="otro" required> Otro</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="curso">Curso:</label>
+                    <select id="curso" name="curso" required>
+                        <option value="">Selecciona un curso</option>
+                        <option value="desarrollo">Desarrollo de software</option>
+                        <option value="analisis">Analista de Datos</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="btn-guardar">Guardar Registro</button>
+            </form>
+        </section>
+
+        <!-- TABLA -->
+        <section id="lista" class="reveal">
+            <div class="tabla-contenedor">
+                <table id="tabla-estudiantes">
+                    <caption>Lista de Estudiantes</caption>
+                    <thead>
+                        <tr>
+                            <th>ID Estudiante</th>
+                            <th>Nombre</th>
+                            <th>E-mail</th>
+                            <th>Curso</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p id="contacto">
+            Correo institucional:
+            <a href="mailto:simon.calle@sena.edu.co" target="_blank" rel="noopener">simon.calle@sena.edu.co</a>
+            <br>
+            Correo personal:
+            <a href="mailto:callesimon22@gmail.com" target="_blank" rel="noopener">callesimon22@gmail.com</a>
+            <br>
+            Instagram:
+            <a href="https://www.instagram.com/01__sc_?cnvx=YXV1bW1uYmJtczht" target="_blank" rel="noopener">Simón
+                Calle</a>
+        </p>
+        <p>&copy; 2026 Simón Stiven Calle Vásquez. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>

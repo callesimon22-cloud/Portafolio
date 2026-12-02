@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio personal - Desarrollador de Software</title>
+</head>
+<style>
+    table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 8px;
+}
+
+</style>
+<body>
+
+    <header>
+        <h1>Simon Stiven Calle Vasquez</h1>
+        <p>Tecnologo Aprendiz del sena en Desarrollo de software</p>
+
+        <nav>
+            <ul>
+                <li><a href = "#sobre-mi">Sobre mi</a></li>
+                <li><a href = "#habilidades">Habilidades</a></li>
+                <li><a href = "#proyectos">Proyectos</a></li>
+                <li><a href = "#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id = "sobre-mi">
+            <h2>Sobre mi</h2>
+            <p>Hola, soy Simon Stiven Calle Vasquez, un desarrollador de software en diversas tecnologías y 
+                lenguajes de programación. Me gusta crear soluciones eficientes para resolver problemas del mundo real.</p>
+
+        </section>
+
+        <section id = "habilidades">
+            <h2>Habilidades</h2>
+            <p>Estas son algunas de mis habilidades y lenguajes en las 
+                que me estoy formando:</p>
+            <ul>
+                <li>Lenguajes de programación: Python y JavaScript</li>
+                <li>Desarrollo web: HTML5, CSS</li>
+                <li>Bases de datos: MySQL</li>
+            </ul>
+        </section>
+
+        <section id = "proyectos">
+            <h2>Proyectos y Retos</h2>
+            
+            <article>
+                <ul>
+                    <li><h3>Templora</h3></li>
+                        <p>Mi pagina se basara en desarrollar una aplicacion web del sector textil diseñada para permitir a 
+                        emprendedores crear y construir su propia plantilla y catalogo personalizada
+                        (Aun no hay vista clara o pagina clara, esta en desarrollo esta pagina ).</p>
+                    <img src = "IMG/Templora.PNG" alt = "Nombre de Templora" width = "400">
+                </ul>
+            </article>
+        </section>
+        
+        <aside>
+            <h3>Enlace de interes</h3>
+            <p>Si deseas investigar mas sobre que es el desarrollo de software, te recomiendo este video:
+                <a href = "https://youtu.be/s5ABwHaN7as" target ="_blank">Que es y etapas de un desarrollador de software</a></p>
+        </aside>
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <form action ="">
+
+
+                <spam>Nombre Completo:</spam>
+                <input type = "text" id = "nombre" placeholder="Tu nombre" required/>
+            </label>
+
+
+            <label for = "email">
+                <spam>Email:</spam>         
+                <input type = "email" id = "email" name="email" placeholder="correo@ejemplo.com" required/>
+            </label>
+
+            <br>
+            <br>
+
+            <label for = "fecha-nacimiento">
+                <spam>Fecha de nacimiento:</spam>
+                <input type = "date" ID = "fecha-nacimiento" name = "fecha-nacimiento" required/>
+            </label>   
+
+
+            <label> 
+                <spam>Genero:</spam>
+                <label><input type = "radio" name= "genero" value = "masculino"  requeired> Masculino
+                <label><input type = "radio" name= "genero" value = "femenino"  requeired> Femenino
+                <label><input type = "radio" name= "genero" value = "Otro"  requeired> Otro
+            </label>
+            
+            <br>
+            <br>
+
+                <label for= "curso">
+                    <spam>Curso:</spam>
+                    <select id = "curso" name = "curso" required>
+                        <option value = ""> Selecciona un curso</option>
+                        <option value = "desarrollo">Desarrollo de software</option>
+                        <option value = "analisis">Analista de Datos</option>
+                    </select>
+                </label>
+
+                <label for= "estado">
+                    <spam>Estado:</spam>
+                    <select id = "estado" name = "estado" required>
+                        <option value = ""> Selecciona un estado</option>
+                        <option value = "activo">Activo</option>
+                        <option value = "inactivo">Inactivo</option>
+                    </select>
+                </label>
+                    </select>
+                </label>
+
+                <button type = "submit" id="btnguardar">Guardar Registro</button>
+        </form>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <table>
+            <h2>Tabla</h2>
+            <table id="miTabla">
+                <thead>
+                    <tr>
+                        <th>ID estudiante</th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Curso</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>        
+               
+                </tbody>
+            </table>
+
+
+    </main>
+    
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <footer>
+        <p id = "contacto">Correo institucional: <a href="mailto:simon.calle@sena.edu.co">simon.calle@sena.edu.co</a>
+        <br>
+            correo personal: <a href="mailto:callesimon22@gmail.com">callesimon22@gmail.com</a>
+        <p>&copy; 2026 Simon Stiven Calle Vasquez. Todos los derechos reservados.</p>
+        
+    </footer>
+
+</body>
+    <script>
+        let idContador = 1;
+
+        document.getElementById('miFormulario').addEventListener('submit', function(e) {
+            e.preventDefault(); // Evita que la página se recargue
+
+            // Capturar los valores
+            const nombre = document.getElementById('nombreCompleto').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const fecha = document.getElementById('fechaNacimiento').value;
+            const genero = document.querySelector('input[name="genero"]:checked');
+            const curso = document.getElementById('cursoSelect').value;
+
+            // Validar si falta algún campo por llenar
+            if (!nombre || !email || !fecha || !genero || !curso) {
+                alert("Es obligatorio llenar todos los elementos.");
+                return;
+            }
+
+            // Crear el ID del estudiante
+            const idEstudiante = 'EST-' + String(idContador).padStart(3, '0');
+
+            // Agregar los datos inmediatamente a la tabla
+            const tbody = document.querySelector('#miTabla tbody');
+            const nuevaFila = document.createElement('tr');
+
+            nuevaFila.innerHTML = `
+                <td>${idEstudiante}</td>
+                <td>${nombre}</td>
+                <td>${email}</td>
+                <td>${curso}</td>
+                <td>Activo</td>
+            `;
+
+            tbody.appendChild(nuevaFila);
+            idContador++;
+
+            // Limpiar el formulario
+            this.reset();
+        });
+    </script>
+
+</html>
